@@ -15,10 +15,9 @@ I don't call APIs and call it AI. I **build from scratch**:
 
 | Project | What I Did | Stack |
 |---|---|---|
-| **[NN-from-scratch](https://github.com/Its-Atharva-Gupta/NN-from-scratch)** 🔥 | MLP with full backprop — Dense, ReLU, Sigmoid, Softmax, Sequential pipeline **from zero** | Pure NumPy |
-| **[SLM](https://github.com/Its-Atharva-Gupta/SLM-Small-Language-Model-from-scratch)** 🤖 | Small Language Model built from scratch — the real way | Python |
-| **Transformer Architecture** 🏗️ | Built the encoder-decoder architecture from scratch (attention, multi-head, everything) *(local project)* | Python |
-| **[NCERT RAG Chatbot](https://github.com/Its-Atharva-Gupta/NCERT-Study-Guide)** 📚 | RAG system that ingests NCERT textbooks and answers questions locally | Python, Embeddings, Vector DB |
+| **[NN-from-scratch](https://github.com/Its-Atharva-Gupta/NN-from-scratch)** 🔥 | MLP with full backprop — Dense layers, ReLU, Sigmoid, Softmax, Sequential pipeline **from zero** | Pure NumPy |
+| **[SLM / Transformer](https://github.com/Its-Atharva-Gupta/SLM-Small-Language-Model-from-scratch)** 🏗️ | **Decoder-only transformer** (GPT-style) from scratch — token embeddings, multi-head self-attention, causal masking, positional encoding, feedforward blocks, training loop. Trained on Shakespeare. | Python + PyTorch |
+| **[NCERT RAG Chatbot](https://github.com/Its-Atharva-Gupta/NCERT-Study-Guide)** 📚 | Local RAG system that ingests NCERT textbooks and answers questions | Python, Embeddings, Vector DB |
 | **[RL Environments](https://github.com/Its-Atharva-Gupta/Portfolio_Env)** 🎮 | Multiple OpenEnv-compatible RL environments for training LLMs | Python, Gym/OpenEnv |
 | **[MCP Tools](https://github.com/Its-Atharva-Gupta/MCP_PLaywright_Use_Logined_Browser)** 🔧 | Canva MCP, Playwright persistent browser — agent infrastructure | Python, TypeScript |
 | **[Shellman](https://github.com/Its-Atharva-Gupta/Shellman)** 🐚 | TUI-based file manager (⭐14 — my most starred) | Python |
@@ -52,7 +51,7 @@ If you're working on something interesting — reach out. I code fast and I lear
 <p align="center">
   <i>Find me on:</i> ·
   <a href="https://github.com/Its-Atharva-Gupta">GitHub</a> ·
-  <!-- Add your links below (remove the arrows):
+  <!-- Uncomment and add your handles:
   <a href="https://linkedin.com/in/YOUR_HANDLE">LinkedIn</a> ·
   <a href="https://x.com/YOUR_HANDLE">X/Twitter</a> ·
   -->
