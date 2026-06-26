@@ -1,6 +1,6 @@
 <!--
-HERMES NOTE: This is your GitHub Profile README. It's the FIRST thing people see when they visit github.com/Its-Atharva-Gupta.
-It tells your story better than a resume ever could.
+This is your GitHub Profile README — it's the first thing people see.
+Keep it updated as you build more.
 -->
 
 # 👋 Hey, I'm Atharva Gupta
@@ -15,13 +15,13 @@ I don't call APIs and call it AI. I **build from scratch**:
 
 | Project | What I Did | Stack |
 |---|---|---|
-| **NN-from-scratch** 🔥 | Built an MLP with full backpropagation — Dense layers, ReLU, Sigmoid, Softmax, Sequential pipeline | Pure NumPy |
-| **Transformer-from-scratch** 🏗️ | Built the Transformer architecture from scratch (encoder, decoder, attention, multi-head) | Python |
-| **NCERT RAG Chatbot** 📚 | Local RAG system that ingests NCERT textbooks and answers questions | Python, Embeddings, Vector DB |
-| **SLM (Small Language Model)** 🤖 | Built a language model from scratch — glorified autocomplete done right | Python |
-| **RL Environments** 🎮 | Multiple OpenEnv-compatible environments for training LLMs (Portfolio, SRE, Wordle, EPL Pipeline) | Python, Gym/OpenEnv |
-| **MCP Tools** 🔧 | Canva MCP server, Playwright MCP persistent browser — building agent infrastructure | Python, TypeScript |
-| **Shellman** 🐚 | TUI-based file manager (my most starred project — ⭐14) | Python |
+| **[NN-from-scratch](https://github.com/Its-Atharva-Gupta/NN-from-scratch)** 🔥 | MLP with full backprop — Dense, ReLU, Sigmoid, Softmax, Sequential pipeline **from zero** | Pure NumPy |
+| **[SLM](https://github.com/Its-Atharva-Gupta/SLM-Small-Language-Model-from-scratch)** 🤖 | Small Language Model built from scratch — the real way | Python |
+| **Transformer Architecture** 🏗️ | Built the encoder-decoder architecture from scratch (attention, multi-head, everything) *(local project)* | Python |
+| **[NCERT RAG Chatbot](https://github.com/Its-Atharva-Gupta/NCERT-Study-Guide)** 📚 | RAG system that ingests NCERT textbooks and answers questions locally | Python, Embeddings, Vector DB |
+| **[RL Environments](https://github.com/Its-Atharva-Gupta/Portfolio_Env)** 🎮 | Multiple OpenEnv-compatible RL environments for training LLMs | Python, Gym/OpenEnv |
+| **[MCP Tools](https://github.com/Its-Atharva-Gupta/MCP_PLaywright_Use_Logined_Browser)** 🔧 | Canva MCP, Playwright persistent browser — agent infrastructure | Python, TypeScript |
+| **[Shellman](https://github.com/Its-Atharva-Gupta/Shellman)** 🐚 | TUI-based file manager (⭐14 — my most starred) | Python |
 
 **Currently:** Deep RL — Q-tables → DQN → PPO → GRPO. Backing up to fundamentals because surface-level doesn't count.
 
@@ -33,14 +33,8 @@ I don't call APIs and call it AI. I **build from scratch**:
 
 - **Reinforcement Learning** that transfers from simulation to real hardware
 - **Quadruped robot control** (Boston Dynamics style, but open-source)
-- **MIT admissions** — because that's where the robotics + RL frontier lives
+- **MIT** — because that's where the robotics + RL frontier lives
 - **Open-source tools** that make AI more accessible
-
----
-
-### 📈 Recent Activity
-
-<!--GITHUB_ACTIVITY:{"rows": 5}-->
 
 ---
 
@@ -56,9 +50,13 @@ If you're working on something interesting — reach out. I code fast and I lear
 ---
 
 <p align="center">
-  <a href="https://linkedin.com/in/atharva-gupta">LinkedIn</a> ·
-  <a href="https://x.com/its_atharva">X/Twitter</a> ·
-  <a href="mailto:atharva@example.com">Email</a>
+  <i>Find me on:</i> ·
+  <a href="https://github.com/Its-Atharva-Gupta">GitHub</a> ·
+  <!-- Add your links below (remove the arrows):
+  <a href="https://linkedin.com/in/YOUR_HANDLE">LinkedIn</a> ·
+  <a href="https://x.com/YOUR_HANDLE">X/Twitter</a> ·
+  -->
+  <a href="mailto:your@email.com">Email</a>
 </p>
 
 <p align="center">
