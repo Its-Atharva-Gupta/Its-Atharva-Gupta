@@ -51,11 +51,8 @@ If you're working on something interesting — reach out. I code fast and I lear
 <p align="center">
   <i>Find me on:</i> ·
   <a href="https://github.com/Its-Atharva-Gupta">GitHub</a> ·
-  <!-- Uncomment and add your handles:
-  <a href="https://linkedin.com/in/YOUR_HANDLE">LinkedIn</a> ·
-  <a href="https://x.com/YOUR_HANDLE">X/Twitter</a> ·
-  -->
-  <a href="mailto:your@email.com">Email</a>
+  <a href="https://www.linkedin.com/in/its-atharva-gupta/">LinkedIn</a> ·
+  <a href="mailto:itsatharva.gupta@gmail.com">Email</a>
 </p>
 
 <p align="center">
